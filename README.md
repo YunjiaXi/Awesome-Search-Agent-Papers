@@ -869,6 +869,7 @@ For a deeper look, check out our survey paper: [A Survey of LLM-based Deep Searc
 | SearchAtlas | [SearchAtlas: Analyzing Agentic Search Strategies via Evidential Query Graphs](https://arxiv.org/abs/2609.10901) | arXiv 2026 |
 | Sci-MMR | [Sci-MMR: Benchmarking Multi-Step Evidence-Grounded Scientific Reasoning in Multimodal Agents](https://arxiv.org/abs/2609.11243) | arXiv 2026 |
 | LawCompass | [LawCompass: Navigating from Legal QA to Multi-Agent Deep Research with Grounded Evidence](https://arxiv.org/abs/2610.01027)) | arXiv 2026 |
+| AICC Bench | [AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?](https://arxiv.org/abs/2612.30293) | arXiv 2026 |
 
 
 Feel free to open an issue or PR to add new papers and benchmarks!
